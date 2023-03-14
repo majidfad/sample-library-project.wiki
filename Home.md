@@ -5,4 +5,4 @@ we separate every Controller, [Service, Util], Repository, DAO(Document-Access-O
 
 | Title |  Description |
 | ------ | ------ |
-| [Controller](./controllers.md) | Api handling for Entities |
+| [Controller](controller.md) | Api handling for Entities |
