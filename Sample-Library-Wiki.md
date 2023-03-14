@@ -3,6 +3,6 @@
 we separate every Controller, [Service, Util], Repository, DAO(Document-Access-Object) wikis
 
 
-| title  |  link  |
+| Title |  Description |
 | ------ | ------ |
-| Controller | [controller](./controller/README.md) |
+| [Controller](./controller/README.md) | Api handling for Entities |
