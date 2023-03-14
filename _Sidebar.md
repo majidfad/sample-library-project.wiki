@@ -1,5 +1,5 @@
 # [Sample Library Project](.)
 * [Controllers](controllers)
-  - [User](controllers/user)
+  - [User](controllers/user.README)
   - [Book](controllers/book)
   - [Loaned](controllers/loaned)
