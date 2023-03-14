@@ -4,6 +4,6 @@ Controllers are crud handler and mapper for us and we can see below some of them
 
 | Controller | Use-Case(?) |
 | ---------- | ---------- |
-| [User](user/README.md) | User CRUD handler |
-| [Book](book/README.md) | Book Crud handler |
-| [Loaned](loaned/README.md) | books loaned to users handler |
+| [User](controller/user/README.md) | User CRUD handler |
+| [Book](controller/book/README.md) | Book Crud handler |
+| [Loaned](controller/loaned/README.md) | books loaned to users handler |
