@@ -5,4 +5,4 @@ we separate every Controller, [Service, Util], Repository, DAO(Document-Access-O
 
 | Title |  Description |
 | ------ | ------ |
-| [Controller](https://github.com/majidfad/sample-library-project/wiki/controllers) | Api handling for Entities |
+| [Controllers](https://github.com/majidfad/sample-library-project/wiki/controllers) | Api handling for Entities |
