@@ -5,4 +5,4 @@ we separate every Controller, [Service, Util], Repository, DAO(Document-Access-O
 
 | title  |  link  |
 | ------ | ------ |
-| Controller | ./controller |
+| Controller | [controller](./controller/README.md) |
